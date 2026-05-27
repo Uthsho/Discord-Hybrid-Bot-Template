@@ -1,0 +1,21 @@
+const { ButtonInteraction } = require('discord.js');
+const Component = require('../../base/Component');
+
+module.exports = class ExampleButton extends Component {
+
+	constructor(client, path) {
+		super(client, path, 'example_button', 'button');
+	}
+
+	/**
+     *
+     * @param {ButtonInteraction} interaction Button interaction
+     */
+	async run(interaction) {
+		interaction.reply({
+			content: 'Button clicked!',
+			ephemeral: true
+		});
+	}
+
+};

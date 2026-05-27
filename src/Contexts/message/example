@@ -1,0 +1,26 @@
+const { MessageContextMenuCommandInteraction } = require('discord.js');
+const Context = require('../../base/Context');
+
+module.exports = class ExampleContextMenu extends Context {
+
+	constructor(client, path) {
+		super(client, path, {
+			name: 'example_message_context',
+			type: 'message',
+			permissions: ['SendMessages']
+		});
+	}
+
+	/**
+         *
+         * @param {MessageContextMenuCommandInteraction} interaction Context interaction
+         */
+	async run(interaction) {
+		interaction.reply({
+			content: 'This is an example context menu command.',
+			ephemeral: true
+		});
+	}
+
+};
+

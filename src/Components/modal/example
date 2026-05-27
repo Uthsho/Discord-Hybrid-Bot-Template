@@ -1,0 +1,21 @@
+const { ModalSubmitInteraction } = require('discord.js');
+const Component = require('../../base/Component');
+
+module.exports = class ModalExample extends Component {
+
+	constructor(client, path) {
+		super(client, path, 'example_modal', 'modal');
+	}
+
+	/**
+         *
+         * @param {ModalSubmitInteraction} interaction Modal Interaction
+         */
+	async run(interaction) {
+		interaction.reply({
+			content: 'You have submitted the modal.',
+			ephemeral: true
+		});
+	}
+
+};

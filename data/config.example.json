@@ -1,0 +1,44 @@
+{
+  "debug": false,
+  "token": "",
+  "CLIENT_ID": "",
+  "prefix": "",
+  "default_command_type": "hybrid",
+  "MENTION_PREFIX": true,
+  "ALLOW_DM": false,
+  "admins": [],
+  "developers": [],
+  "private": {
+    "servers": [
+      {
+        "id": "",
+        "all": true,
+        "allowed_cmds": [],
+        "allowed_context": []
+      }
+    ]
+  },
+  "presence": {
+    "status": "",
+    "activity": {
+      "name": "",
+      "type": ""
+    }
+  },
+  "db": {
+    "active": false,
+    "name": "",
+    "database": "",
+    "username": "",
+    "password": "",
+    "dialect": "",
+    "logging": false
+  },
+  "redis": {
+    "active": false,
+    "host": "127.0.0.1",
+    "port": 6379,
+    "db": 1,
+    "password": ""
+  }
+}

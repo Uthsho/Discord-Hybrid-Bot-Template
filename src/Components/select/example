@@ -1,0 +1,20 @@
+const Component = require('../../base/Component');
+
+module.exports = class SelectExample extends Component {
+
+	constructor(client, path) {
+		super(client, path, 'example_string_select', 'string_select');
+	}
+
+	/**
+     *
+     * @param {SelectMenuInteraction} interaction Select Menu Interaction
+     */
+	async run(interaction) {
+		interaction.reply({
+			content: 'You have selected an option.',
+			ephemeral: true
+		});
+	}
+
+};

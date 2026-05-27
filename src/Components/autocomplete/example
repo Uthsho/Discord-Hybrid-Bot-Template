@@ -1,0 +1,22 @@
+const { AutocompleteInteraction } = require('discord.js');
+const Component = require('../../base/Component');
+
+module.exports = class ExampleAutoComplete extends Component {
+
+	constructor(client, path) {
+		super(client, path, 'example_autocomplete', 'autocomplete');
+	}
+
+	/**
+         *
+         * @param {AutocompleteInteraction} interaction AutoComplete interaction
+         */
+	async run(interaction) {
+		await interaction.respond([
+			{ name: 'Option 1', value: 'option1' },
+			{ name: 'Option 2', value: 'option2' },
+			{ name: 'Option 3', value: 'option3' }
+		]);
+	}
+
+};
